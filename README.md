@@ -22,3 +22,7 @@ make
 ## 解説
 
 要素数で戦略を切り替える構成で、少数個は専用ソート、多数個は基数ソート（binary radix sort）を使う。Libft をコピー同梱しているため、Libft 本体リポジトリ側の修正は自動では反映されない。
+
+## 解説資料
+
+複数ページの解説資料: [docs/guide/README.md](docs/guide/README.md)
